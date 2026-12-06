@@ -41,3 +41,8 @@ button.ghost { background:transparent; color:var(--muted); }
 #preview a { color:var(--accent); } #preview blockquote { border-left-color:#b58900; }
 textarea { background:#fdf6e3; }
 .warn { background:#fdecc8; color:#6b4b00; }
+
+/* Responsive */
+button, input { min-height:40px; }
+input, textarea { font-size:16px; }
+@media (min-width:761px) and (max-width:1000px) { aside { width:200px; } }

@@ -8,6 +8,10 @@ A notes app with a live Markdown preview, instant search and automatic saving in
 
 ![Editor and live preview](screenshots/app.png)
 
+Responsive from 375px phones to wide desktops:
+
+<img src="screenshots/mobile.png" alt="Mobile view" width="260">
+
 _Screenshots are real captures of the running project._
 
 ## Features
