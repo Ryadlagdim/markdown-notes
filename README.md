@@ -1,5 +1,7 @@
 # Markdown Notes
 
+**Live demo:** [https://ryadlagdim.github.io/markdown-notes/](https://ryadlagdim.github.io/markdown-notes/)
+
 A notes app with a live Markdown preview, instant search and automatic saving in your browser. The Markdown renderer is written from scratch and escapes all input, so a note can never inject HTML or scripts.
 
 ## Screenshots
